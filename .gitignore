@@ -1,0 +1,32 @@
+# Secrets
+.env
+.env.local
+.env*.local
+.passwords.txt
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build
+.next/
+dist/
+build/
+
+# Playwright
+screenshots/
+test-results/
+playwright-report/
+.cache/
+
+# Misc
+.DS_Store
+*.log
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.iml

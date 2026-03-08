@@ -1,0 +1,11 @@
+id,email,devpost_username,password,github_username,status,created_at,notes
+01,devpost-01@west0n.top,weston_dev_01,[REDACTED],west0nG,pending,,
+02,devpost-02@west0n.top,weston_dev_02,[REDACTED],west0nG,pending,,
+03,devpost-03@west0n.top,weston_dev_03,[REDACTED],west0nG,pending,,
+04,devpost-04@west0n.top,weston_dev_04,[REDACTED],west0nG,pending,,
+05,devpost-05@west0n.top,weston_dev_05,[REDACTED],west0nG,pending,,
+06,devpost-06@west0n.top,weston_dev_06,[REDACTED],west0nG,pending,,
+07,devpost-07@west0n.top,weston_dev_07,[REDACTED],west0nG,pending,,
+08,devpost-08@west0n.top,weston_dev_08,[REDACTED],west0nG,pending,,
+09,devpost-09@west0n.top,weston_dev_09,[REDACTED],west0nG,pending,,
+10,devpost-10@west0n.top,weston_dev_10,[REDACTED],west0nG,pending,,
